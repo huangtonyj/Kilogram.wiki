@@ -61,7 +61,7 @@ column name | data type | null? | indexed? | unique? | key?
 `created_at`|datetime|no|||
 `updated_at`|datetime|no|||
 
-## `location`
+## `locations`
 column name | data type | null? | indexed? | unique? | key?
 ------------|-----------|-------|----------|---------|------
 `id`|integer|no|||primary
