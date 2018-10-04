@@ -22,7 +22,7 @@ column name | data type | null? | indexed? | unique? | key?
 `created_at`|datetime|no|||
 `updated_at`|datetime|no|||
 
-*note: do not store img_url with ActiveStorage, AWS takes care of it.
+*note: do not store img_url with ActiveStorage, AWS takes care of it. but do store in frontend state
 
 ## `comments`
 column name | data type | null? | indexed? | unique? | key?
