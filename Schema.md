@@ -16,7 +16,7 @@ column name | data type | null? | indexed? | unique? | key?
 column name | data type | null? | indexed? | unique? | key?
 ------------|-----------|-------|----------|---------|------
 `id`|integer|no|||primary
-`user_id`|integer|no|yes||foreign
+`author_id (user_id)`|integer|no|yes||foreign
 `img_url`|string|no|||
 `location_id`|integer||yes||foreign
 `created_at`|datetime|no|||
