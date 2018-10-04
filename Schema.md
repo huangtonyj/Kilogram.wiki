@@ -21,6 +21,7 @@ column name | data type | null? | indexed? | unique? | key?
 `location_id`|integer||yes||foreign
 `created_at`|datetime|no|||
 `updated_at`|datetime|no|||
+
 *note: do not store img_url with ActiveStorage, AWS takes care of it.
 
 ## `comments`
