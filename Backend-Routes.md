@@ -16,3 +16,23 @@
 * POST /api/posts - creates a post
 * GET /api/posts - returns users feed
 * GET /api/posts/:id - returns post
+
+### `comments`
+* POST /api/posts - creates a post
+* GET /api/posts - returns users feed
+* GET /api/posts/:id - returns post
+
+### `likes`
+* POST /api/posts - creates a post
+* GET /api/posts - returns users feed
+* GET /api/posts/:id - returns post
+
+### `follows`
+* POST /api/posts - creates a post
+* GET /api/posts - returns users feed
+* GET /api/posts/:id - returns post
+
+### `locations`
+* POST /api/posts - creates a post
+* GET /api/posts - returns users feed
+* GET /api/posts/:id - returns post
