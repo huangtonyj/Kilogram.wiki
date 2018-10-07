@@ -16,9 +16,9 @@ column name | data type | null? | indexed? | unique? | key?
 column name | data type | null? | indexed? | unique? | key?
 ------------|-----------|-------|----------|---------|------
 `id`|integer|no|||primary
-`author_id (user_id)`|integer|no|yes||foreign
+`author_id`|integer|no|yes||foreign -users
 `img_url`|string|no|||
-`location_id`|integer||yes||foreign
+`location_id`|integer||yes||foreign -locations
 `created_at`|datetime|no|||
 `updated_at`|datetime|no|||
 
@@ -29,8 +29,8 @@ column name | data type | null? | indexed? | unique? | key?
 ------------|-----------|-------|----------|---------|------
 `id`|integer|no|||primary
 `post_id`|integer|no|yes||foreign
-`parent_comment_id`|integer||yes||foreign
-`author_id (user_id)`|integer|no|yes||foreign
+`parent_comment_id`|integer||yes||foreign -comments
+`author_id (user_id)`|integer|no|yes||foreign -users
 `comment`|text|no|||
 `created_at`|datetime|no|||
 `updated_at`|datetime|no|||
@@ -39,8 +39,8 @@ column name | data type | null? | indexed? | unique? | key?
 column name | data type | null? | indexed? | unique? | key?
 ------------|-----------|-------|----------|---------|------
 `id`|integer|no|||primary
-`post_id`|integer|no|user_id|user_id|foreign
-`user_id`|integer|no|post_id|post_id|foreign
+`post_id`|integer|no|user_id|user_id|foreign -posts
+`user_id`|integer|no|post_id|post_id|foreign -users
 `created_at`|datetime|no|||
 `updated_at`|datetime|no|||
 
@@ -48,8 +48,8 @@ column name | data type | null? | indexed? | unique? | key?
 column name | data type | null? | indexed? | unique? | key?
 ------------|-----------|-------|----------|---------|------
 `id`|integer|no|||primary
-`follower_id (user_id)`|integer|no|followee_id|followee_id|foreign
-`followee_id (user_id)`|integer|no|follower_id|follower_id|foreign
+`follower_id (user_id)`|integer|no|followee_id|followee_id|foreign -users
+`followee_id (user_id)`|integer|no|follower_id|follower_id|foreign -users
 `created_at`|datetime|no|||
 `updated_at`|datetime|no|||
 
