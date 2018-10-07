@@ -46,17 +46,9 @@ column name | data type | null? | indexed? | unique? | key?
 
 ## `follows`
 column name | data type | null? | indexed? | unique? | key?
-------------|-----------|-------|----------|---------|------
-`id`|integer|no|||primary
+------------|-----------|-------|----------|---------|------`id`|integer|no|||primary
 `follower_id`|integer|no|followee_id|followee_id|foreign -users
 `followee_id`|integer|no|follower_id|follower_id|foreign -users
 `created_at`|datetime|no|||
 `updated_at`|datetime|no|||
 
-## `locations`
-column name | data type | null? | indexed? | unique? | key?
-------------|-----------|-------|----------|---------|------
-`id`|integer|no|||primary
-`location`|string|no||yes|
-`created_at`|datetime|no|||
-`updated_at`|datetime|no|||
