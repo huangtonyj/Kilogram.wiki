@@ -8,7 +8,7 @@ column name | data type | null? | indexed? | unique? | key?
 `email`|string|no|yes|yes|
 `pasword_digest`|string|no|||
 `session_token`|string|no|yes|yes|
-`description`|text|no|||
+`description`|text|yes|||
 `created_at`|datetime|no|||
 `updated_at`|datetime|no|||
 
