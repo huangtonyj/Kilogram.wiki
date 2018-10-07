@@ -5,7 +5,7 @@
 
 ## API Endpoints
 ### `users`
-* GET /api/users - returns the user information
+* GET /api/users - returns the user info
 * POST /api/users - sign up
 
 ### `session`
@@ -30,5 +30,5 @@
 * DELETE /api/posts/:post_id/likes - unlike a post
 
 ### `follows`
-* POST /api/users/follows - follow a user
-* DELETE /api/users/follows - unfollow a user
+* POST /api/users/:id/follows - follow a user
+* DELETE /api/users/:id/follows - unfollow a user
