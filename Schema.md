@@ -28,9 +28,9 @@ column name | data type | null? | indexed? | unique? | key?
 column name | data type | null? | indexed? | unique? | key?
 ------------|-----------|-------|----------|---------|------
 `id`|integer|no|||primary
-`post_id`|integer|no|yes||foreign
+`post_id`|integer|no|yes||foreign -posts
 `parent_comment_id`|integer||yes||foreign -comments
-`author_id (user_id)`|integer|no|yes||foreign -users
+`author_id`|integer|no|yes||foreign -users
 `comment`|text|no|||
 `created_at`|datetime|no|||
 `updated_at`|datetime|no|||
@@ -48,8 +48,8 @@ column name | data type | null? | indexed? | unique? | key?
 column name | data type | null? | indexed? | unique? | key?
 ------------|-----------|-------|----------|---------|------
 `id`|integer|no|||primary
-`follower_id (user_id)`|integer|no|followee_id|followee_id|foreign -users
-`followee_id (user_id)`|integer|no|follower_id|follower_id|foreign -users
+`follower_id`|integer|no|followee_id|followee_id|foreign -users
+`followee_id`|integer|no|follower_id|follower_id|foreign -users
 `created_at`|datetime|no|||
 `updated_at`|datetime|no|||
 
