@@ -31,8 +31,3 @@
 * POST /api/posts - creates a post
 * GET /api/posts - returns users feed
 * GET /api/posts/:id - returns post
-
-### `locations`
-* POST /api/posts - creates a post
-* GET /api/posts - returns users feed
-* GET /api/posts/:id - returns post
