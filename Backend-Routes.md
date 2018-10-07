@@ -15,19 +15,20 @@
 ### `posts`
 * POST /api/posts - creates a post
 * GET /api/posts - returns users feed
-* GET /api/posts/:id - returns post
+
+* GET /api/posts/:id - returns a post
+* PATCH /api/posts/:id - edits a post
+* DELETE /api/posts/:id - removes a post
 
 ### `comments`
-* POST /api/posts - creates a post
-* GET /api/posts - returns users feed
-* GET /api/posts/:id - returns post
+* POST /api/posts/:post_id/comments - comment on a post
+* PATCH /api/posts/:post_id/comments - edit comment
+* DELETE /api/posts/:post_id/comments - delete comment
 
 ### `likes`
-* POST /api/posts - creates a post
-* GET /api/posts - returns users feed
-* GET /api/posts/:id - returns post
+* POST /api/posts/:post_id/likes - like a post
+* DELETE /api/posts/:post_id/likes - unlike a post
 
 ### `follows`
-* POST /api/posts - creates a post
-* GET /api/posts - returns users feed
-* GET /api/posts/:id - returns post
+* POST /api/users/follows - follow a user
+* DELETE /api/users/follows - unfollow a user
