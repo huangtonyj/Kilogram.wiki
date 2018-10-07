@@ -12,7 +12,7 @@
 * POST /api/session -sign in
 * DELETE /api/session - sign out
 
-### 'posts`
+### `posts`
 * POST /api/posts - creates a post
 * GET /api/posts - returns users feed
 * GET /api/posts/:id - returns post
