@@ -53,14 +53,6 @@ column name | data type | null? | indexed? | unique? | key?
 `created_at`|datetime|no|||
 `updated_at`|datetime|no|||
 
-## `tags`
-column name | data type | null? | indexed? | unique? | key?
-------------|-----------|-------|----------|---------|------
-`id`|integer|no|||primary
-`tag`|string|no||yes|
-`created_at`|datetime|no|||
-`updated_at`|datetime|no|||
-
 ## `locations`
 column name | data type | null? | indexed? | unique? | key?
 ------------|-----------|-------|----------|---------|------
