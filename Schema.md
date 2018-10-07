@@ -4,7 +4,7 @@
 column name | data type | null? | indexed? | unique? | key?
 ------------|-----------|-------|----------|---------|------
 `id`|integer|no|||primary
-`username/email`|string|no|yes|yes|
+`username`|string|no|yes|yes|
 `email`|string|no|yes|yes|
 `pasword_digest`|string|no|||
 `session_token`|string|no|yes|yes|
