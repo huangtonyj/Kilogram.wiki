@@ -96,15 +96,15 @@
       }
     }
   },
-  ui: {
-    loading: true/false
+  session: {
+    currentUserId: 1
   },
   errors: {
     login: ["Invalid login credentials"],
     commentForm: ["Comment cannot be blank"]
   },
-  session: {
-    currentUserId: 1
+  ui: {
+    loading: true/false
   }
 }
 ```
