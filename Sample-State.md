@@ -18,65 +18,65 @@
     posts: {
       1: {
         id: 1,
-        author_id: 1,
-        img_url: 'www.aws.com',
-        location_id: '1',
-        created_at: 201810040042
+        authorId: 1,
+        imgUrl: 'www.aws.com',
+        locationId: '1',
+        createdAt: 201810040042
       },
       2: {
         id: 2,
-        author_id: 1,
-        img_url: 'www.aws.com',
-        location_id: '2',
-        created_at: 201810040043
+        authorId: 1,
+        imgUrl: 'www.aws.com',
+        locationId: '2',
+        createdAt: 201810040043
       },
       3: {
         id: 3,
-        author_id: 2,
-        img_url: 'www.aws.com',
-        location_id: '1',
-        created_at: 201810040044
+        authorId: 2,
+        imgUrl: 'www.aws.com',
+        locationId: '1',
+        createdAt: 201810040044
       },
       4: {
         id: 4,
-        author_id: 2,
-        img_url: 'www.aws.com',
-        location_id: '3',
-        created_at: 201810040045
+        authorId: 2,
+        imgUrl: 'www.aws.com',
+        locationId: '3',
+        createdAt: 201810040045
       }
     },
     comments: {
       1: {
         id: 1,
-        post_id: 1,
-        parent_comment_id: ,
-        author_id: 2,
+        postId: 1,
+        parentCommentId: ,
+        authorId: 2,
         comment: 'awesome picture!'
-        created_at: 201810040046
+        createdAt: 201810040046
       } 
     },
     likes: {
       1: {
         id: 1,
-        post_id: 1,
-        user_id: 2
+        postId: 1,
+        userId: 2
       },
       2: {
         id: 2,
-        post_id: 3,
-        user_id: 1
+        postId: 3,
+        userId: 1
       }
     },
     follows: {
       1: {
         id: 1,
-        follower_id: 1,
-        followe2_id: 2,
+        followerId: 1,
+        followeeId: 2,
       },
       2: {
         id: 2,
-        follower_id: 2,
-        followe2_id: 1,
+        followerId: 2,
+        followeeId: 1,
       }
     },
     tags: {
