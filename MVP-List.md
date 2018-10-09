@@ -19,7 +19,7 @@ Kilogram, an Instagram clone, is a photo and video sharing social networking ser
 
 ## 5. Comments (2018-10-14, 1 days)
 * Signed-in user can comment on other users' media
-* CRUD: CREATE, READ, UPDATE, DELETE
+* CRUD: CREATE, READ, DELETE
 
 ## 6. Follows & Photo Feed (2018-10-15, 3 days)
 * Signed-in user can follow other users
