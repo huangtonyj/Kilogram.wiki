@@ -44,6 +44,8 @@ column name | data type | null? | indexed? | unique? | key?
 `created_at`|datetime|no|||
 `updated_at`|datetime|no|||
 
+* index on `[:post_id, :user_id] unique: true`
+
 ## `follows`
 column name | data type | null? | indexed? | unique? | key?
 ------------|-----------|-------|----------|---------|------
@@ -52,4 +54,6 @@ column name | data type | null? | indexed? | unique? | key?
 `followee_id`|integer|no|follower_id|follower_id|foreign -users
 `created_at`|datetime|no|||
 `updated_at`|datetime|no|||
+
+* index on `[:followee_id, :follower_id] unique: true`
 
