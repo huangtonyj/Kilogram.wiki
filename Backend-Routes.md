@@ -22,13 +22,13 @@
 
 ### `comments`
 * POST /api/posts/:post_id/comments - comment on a post
-* PATCH /api/posts/:post_id/comments - edit comment
-* DELETE /api/posts/:post_id/comments - delete comment
+* PATCH /api/comments/:id - edit comment
+* DELETE /api/comments/:id - delete comment
 
 ### `likes`
 * POST /api/posts/:post_id/likes - like a post
-* DELETE /api/posts/:post_id/likes - unlike a post
+* DELETE /api/likes/:id - unlike a post
 
 ### `follows`
 * POST /api/users/:id/follows - follow a user
-* DELETE /api/users/:id/follows - unfollow a user
+* DELETE /api/follows/:id - unfollow a user
