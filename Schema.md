@@ -18,6 +18,7 @@ column name | data type | null? | indexed? | unique? | key?
 `id`|integer|no|||primary
 `author_id`|integer|no|yes||foreign -users
 `img_url`|string|no|||
+`caption`|text||||
 `location_id`|integer||yes||foreign -locations
 `created_at`|datetime|no|||
 `updated_at`|datetime|no|||
