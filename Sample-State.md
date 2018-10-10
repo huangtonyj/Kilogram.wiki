@@ -97,7 +97,7 @@
     }
   },
   session: {
-    currentUserId: 1
+    id: 1
   },
   errors: {
     login: ["Invalid login credentials"],
