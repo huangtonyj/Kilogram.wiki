@@ -41,8 +41,6 @@ column name | data type | null? | indexed? | unique? | key?
 `id`|integer|no|||primary
 `post_id`|integer|no|user_id|user_id|foreign -posts
 `user_id`|integer|no|post_id|post_id|foreign -users
-`created_at`|datetime|no|||
-`updated_at`|datetime|no|||
 
 * index on `[:post_id, :user_id] unique: true`
 
@@ -52,8 +50,6 @@ column name | data type | null? | indexed? | unique? | key?
 `id`|integer|no|||primary
 `follower_id`|integer|no|followee_id|followee_id|foreign -users
 `followee_id`|integer|no|follower_id|follower_id|foreign -users
-`created_at`|datetime|no|||
-`updated_at`|datetime|no|||
 
 * index on `[:followee_id, :follower_id] unique: true`
 
