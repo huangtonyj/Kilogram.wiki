@@ -1,7 +1,7 @@
 Welcome to the Kilogram wiki!
 
 # Kilogram Design Documents
-[Kilogram Live](https://github.com/huangtonyj/Kilogram/wiki/)
+[Kilogram Live](https://kil0gram.herokuapp.com)
 
 * [MVP List](https://github.com/huangtonyj/Kilogram/wiki/MVP-List)
 * [Schema](https://github.com/huangtonyj/Kilogram/wiki/Schema)
