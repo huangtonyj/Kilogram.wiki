@@ -21,6 +21,7 @@
         authorId: 1,
         imgUrl: 'www.aws.com',
         locationId: '1',
+        liked_by: [1, 2, 3, 4, 5],
         createdAt: 201810040042
       },
       2: {
@@ -28,6 +29,7 @@
         authorId: 1,
         imgUrl: 'www.aws.com',
         locationId: '2',
+        liked_by: [1, 2, 3, 4, 5],
         createdAt: 201810040043
       },
       3: {
@@ -35,6 +37,7 @@
         authorId: 2,
         imgUrl: 'www.aws.com',
         locationId: '1',
+        liked_by: [1, 2, 3, 4, 5],
         createdAt: 201810040044
       },
       4: {
@@ -42,6 +45,7 @@
         authorId: 2,
         imgUrl: 'www.aws.com',
         locationId: '3',
+        liked_by: [1, 2, 3, 4, 5],
         createdAt: 201810040045
       }
     },
@@ -54,18 +58,6 @@
         comment: 'awesome picture!'
         createdAt: 201810040046
       } 
-    },
-    likes: {
-      1: {
-        id: 1,
-        postId: 1,
-        userId: 2
-      },
-      2: {
-        id: 2,
-        postId: 3,
-        userId: 1
-      }
     },
     follows: {
       1: {
