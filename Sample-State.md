@@ -76,16 +76,6 @@
         id: 1,
         tag: 'HashTag'
       }
-    },
-    locations: {
-      1: {
-        id: 1,
-        location: 'Boston'
-      },
-      2: {
-        id: 2,
-        location: 'San Francisco'
-      }
     }
   },
   session: {
