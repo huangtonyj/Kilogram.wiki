@@ -7,7 +7,15 @@
       1: {
         id: 1,
         username: 'futuretony'
-        description: '📷 Sony a7rIII'
+        description: '📷 Sony a7rIII',
+        followees: {
+          1: true,
+          3: true
+        },
+        followers: {
+          2: true,
+          3: true
+        },
       }
       2: {
         id: 2,
@@ -21,7 +29,11 @@
         authorId: 1,
         imgUrl: 'www.aws.com',
         locationId: '1',
-        liked_by: [1, 2, 3, 4, 5],
+        likers: {
+          1: true
+          2: true
+          4: true
+        },
         createdAt: 201810040042
       },
       2: {
@@ -29,25 +41,13 @@
         authorId: 1,
         imgUrl: 'www.aws.com',
         locationId: '2',
-        liked_by: [1, 2, 3, 4, 5],
+        likers: {
+          1: true
+          3: true
+          5: true
+        },,
         createdAt: 201810040043
       },
-      3: {
-        id: 3,
-        authorId: 2,
-        imgUrl: 'www.aws.com',
-        locationId: '1',
-        liked_by: [1, 2, 3, 4, 5],
-        createdAt: 201810040044
-      },
-      4: {
-        id: 4,
-        authorId: 2,
-        imgUrl: 'www.aws.com',
-        locationId: '3',
-        liked_by: [1, 2, 3, 4, 5],
-        createdAt: 201810040045
-      }
     },
     comments: {
       1: {
@@ -58,24 +58,6 @@
         comment: 'awesome picture!'
         createdAt: 201810040046
       } 
-    },
-    follows: {
-      1: {
-        id: 1,
-        followerId: 1,
-        followeeId: 2,
-      },
-      2: {
-        id: 2,
-        followerId: 2,
-        followeeId: 1,
-      }
-    },
-    tags: {
-      1: {
-        id: 1,
-        tag: 'HashTag'
-      }
     }
   },
   session: {
