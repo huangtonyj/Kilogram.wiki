@@ -6,6 +6,7 @@ column name | data type | null? | indexed? | unique? | key?
 `id`|integer|no|||primary
 `username`|string|no|yes|yes|
 `email`|string|no|yes|yes|
+`fullname`|string|no|||
 `pasword_digest`|string|no|||
 `session_token`|string|no|yes|yes|
 `description`|text||||
@@ -18,7 +19,7 @@ column name | data type | null? | indexed? | unique? | key?
 `id`|integer|no|||primary
 `author_id`|integer|no|yes||foreign -users
 `caption`|text||||
-`location_id`|integer||yes||foreign -locations
+`location`|string||||
 `created_at`|datetime|no|||
 `updated_at`|datetime|no|||
 
